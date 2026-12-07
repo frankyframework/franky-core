@@ -24,7 +24,7 @@ class configure
 
     public function getUploadDir()
     {
-        return "/public/upload/".$this->modulo;
+        return "/upload/".$this->modulo;
     }
 
 }
